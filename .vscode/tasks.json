@@ -4,28 +4,46 @@
 		{
 			"type": "npm",
 			"script": "watch",
-			"problemMatcher": "$tsc-watch",
+			"problemMatcher": {
+				"owner": "esbuild-watch",
+				"pattern": {
+					"regexp": "^$"
+				},
+				"background": {
+					"activeOnStart": true,
+					"beginsPattern": ".",
+					"endsPattern": "Watching for changes\\.\\.\\."
+				}
+			},
 			"isBackground": true,
 			"presentation": {
-				"reveal": "never"
+                "focus": true,
+                "close": true,
+                "showReuseMessage": false,
 			},
-			"group": {
-				"kind": "build",
-				"isDefault": true
-			},
+			"group": "none",
 			"label": "npm: watch"
 		},
 		{
 			"type": "npm",
 			"script": "compile",
-			"group": "build",
+			"group": "none",
 			"problemMatcher": [],
 			"label": "npm: compile"
 		},
 		{
+			"type": "shell",
+			"label": "clean",
+			"command": "rm",
+			"args": ["-rf", "out"],
+			"problemMatcher": [],
+			"group": "none"
+		},
+		{
 			"type": "npm",
 			"script": "package",
-			"group": "build",
+			"dependsOn": "npm: compile",
+			"group": "none",
 			"problemMatcher": [],
 			"label": "npm: package"
 		}

@@ -1,11 +1,11 @@
 {
-  "name": "show-charcode",
+  "name": "charcodestatus",
   "displayName": "Show Character Code",
   "description": "Displays the Unicode code point, decimal value, and character name of the character at the cursor in the status bar.",
   "version": "0.1.0",
-  "publisher": "your-publisher-id",
+  "publisher": "stackcon",
   "engines": {
-    "vscode": "^1.80.0"
+    "vscode": "^1.110.0"
   },
   "categories": [
     "Other"
@@ -17,7 +17,9 @@
   "scripts": {
     "compile": "node esbuild.js",
     "watch": "node esbuild.js --watch",
-    "package": "vsce package"
+    "package": "vsce package",
+    "clean": "rm -rf out",
+    "distclean": "rm -rf out node_modules"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",
