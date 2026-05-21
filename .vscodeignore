@@ -2,7 +2,7 @@ node_modules/
 src/
 .vscode/
 .github/
-filestatus.code-workspace
+*.code-workspace
 tsconfig.json
 esbuild.js
 .gitignore
