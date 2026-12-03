@@ -2,10 +2,14 @@
   "name": "charcodestatus",
   "displayName": "Show Character Code",
   "description": "Displays the Unicode code point, decimal value, and character name of the character at the cursor in the status bar.",
-  "version": "0.1.0",
-  "publisher": "stackcon",
+  "version": "0.1.1",
+  "publisher": "ConradStack",
   "engines": {
     "vscode": "^1.110.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ConradStack/vscode-charcodestatus.git"
   },
   "categories": [
     "Other"
@@ -17,7 +21,7 @@
   "scripts": {
     "compile": "node esbuild.js",
     "watch": "node esbuild.js --watch",
-    "package": "vsce package",
+    "package": "vsce package --no-dependencies --skip-license",
     "clean": "rm -rf out",
     "distclean": "rm -rf out node_modules"
   },

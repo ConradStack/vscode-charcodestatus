@@ -6,3 +6,4 @@ src/
 tsconfig.json
 esbuild.js
 .gitignore
+out/**/*.map
